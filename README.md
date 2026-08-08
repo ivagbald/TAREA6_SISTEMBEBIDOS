@@ -30,3 +30,4 @@ Abre un nuevo proyecto ESP32 en Wokwi.
 Pega el código fuente en el editor de código.
 Reemplaza el contenido de la pestaña `diagram.json` con el código JSON del esquema, el cual generará automáticamente la placa, el LED, la resistencia y el botón con sus respectivas conexiones.
 Inicia la simulación para visualizar el comportamiento en el monitor serial y en el circuito interactivo.
+SIMULACION DE WOKWI: https://wokwi.com/projects/471750304859890689
